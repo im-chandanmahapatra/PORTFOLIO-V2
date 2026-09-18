@@ -1,11 +1,11 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/data-BJmZkLQi.js
+//#region node_modules/.nitro/vite/services/ssr/assets/data-BQZjbLAb.js
 var profile = {
 	name: "Chandan Mahapatra",
 	location: "Jeypore, Odisha · India",
-	email: "cmahapatra2400@gmail.com",
+	email: "chandanmahapatra2400@gmail.com",
 	linkedin: "https://www.linkedin.com/in/chandan-mahapatra",
-	github: "https://github.com/dev-chadan24",
-	githubHandle: "dev-chadan24",
+	github: "https://github.com/im-chandanmahapatra",
+	githubHandle: "im-chandanmahapatra",
 	resume: "/Chandan_Mahapatra_Resume.pdf",
 	researchPaper: "/Chandan_Mahapatra_Research_Paper.pdf",
 	tagline: "Turning ideas into products people actually use.",
@@ -177,8 +177,8 @@ var projects = [
 			"Reminders escalate through calm channels, never alarm-style.",
 			"Weekly-first views make adherence patterns obvious at a glance."
 		],
-		github: "https://github.com/dev-chadan24",
-		githubRepo: "dev-chadan24/doseloop",
+		github: "https://github.com/im-chandanmahapatra",
+		githubRepo: "im-chandanmahapatra/doseloop",
 		keyLearning: {
 			quote: "Friction breaks habits. Noise breaks trust.",
 			description: "The biggest lesson from building DoseLoop wasn't technical—it was behavioral. Every unnecessary interaction increases the chance that users abandon healthy routines. Good healthcare products succeed by reducing cognitive load rather than adding more features."
@@ -216,8 +216,8 @@ var projects = [
 			"Micro-interactions tuned for long, focused sessions.",
 			"Architecture ready for new asset classes and reporting flows."
 		],
-		github: "https://github.com/dev-chadan24",
-		githubRepo: "dev-chadan24/harvestiq",
+		github: "https://github.com/im-chandanmahapatra",
+		githubRepo: "im-chandanmahapatra/harvestiq",
 		keyLearning: {
 			quote: "When the data is volatile, the interface must be absolute.",
 			description: "Building HarvestIQ reinforced that users don't make financial decisions from raw market data—they make decisions from confidence. The interface must stay calm, consistent, and predictable even when live market data changes every second."
@@ -251,8 +251,8 @@ var projects = [
 			"Chart.js visualisations for patterns.",
 			"MySQL for structured storage."
 		],
-		github: "https://github.com/dev-chadan24",
-		githubRepo: "dev-chadan24/expense-tracker"
+		github: "https://github.com/im-chandanmahapatra",
+		githubRepo: "im-chandanmahapatra/expense-tracker"
 	},
 	{
 		slug: "one-stop",
@@ -279,8 +279,8 @@ var projects = [
 			"Category navigation and data display.",
 			"Consistent visual language across the platform."
 		],
-		github: "https://github.com/dev-chadan24",
-		githubRepo: "dev-chadan24/one-stop"
+		github: "https://github.com/im-chandanmahapatra",
+		githubRepo: "im-chandanmahapatra/one-stop"
 	}
 ];
 var research = {

@@ -2,7 +2,7 @@
 Developer: Chandan Mahapatra
 Role: Frontend Engineer & Product Designer
 Location: Jeypore, Odisha, India
-GitHub: github.com/dev-chadan24
+GitHub: github.com/im-chandanmahapatra
 LinkedIn: linkedin.com/in/chandan-mahapatra
 
 /* SITE */

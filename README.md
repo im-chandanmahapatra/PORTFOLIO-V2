@@ -10,7 +10,7 @@ A handcrafted engineering portfolio built with **React 19**, **TanStack Start**,
 
 ```
 src/
-├── assets/Images/          # Project screenshots, portrait video, signature
+├── assets/Images/          # Project screenshots, portrait photo, signature
 ├── components/
 │   ├── portfolio/          # Domain components (Hero, Work, Skills, About, etc.)
 │   │   ├── data.ts         # Single source of truth — all project/profile data
@@ -111,7 +111,7 @@ src/
 ### Setup
 
 ```bash
-git clone https://github.com/dev-chadan24/portfolio-v2.git
+git clone https://github.com/im-chandanmahapatra/portfolio-v2.git
 cd portfolio-v2
 npm install
 cp .env.example .env    # Add your Resend API key

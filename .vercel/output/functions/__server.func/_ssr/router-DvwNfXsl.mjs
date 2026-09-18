@@ -2,13 +2,13 @@ import { o as __toESM } from "../_runtime.mjs";
 import { _ as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, g as useNavigate, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { n as require_jsx_runtime, r as require_react, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { n as useTheme, t as ThemeProvider } from "./ThemeProvider-yVDAGyHN.mjs";
-import { t as profile } from "./data-BJmZkLQi.mjs";
-import { t as Route } from "./work._slug-BEhfsRFq.mjs";
+import { t as profile } from "./data-BQZjbLAb.mjs";
+import { t as Route } from "./work._slug-DXsu3QwU.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
 import { t as ReactLenis } from "../_libs/lenis.mjs";
 import { o as motion, s as AnimatePresence } from "../_libs/framer-motion.mjs";
 import { a as Search, c as Mail, d as House, f as Github, m as FileText, n as User, o as Moon, r as Sun, u as Linkedin, w as ArrowRight, x as Briefcase } from "../_libs/lucide-react.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-BOnGh5mw.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-DvwNfXsl.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var styles_default = "/assets/styles-BtL-jn4Q.css";
@@ -445,7 +445,7 @@ function RootShell({ children }) {
 						url: "https://chandanmahapatra.com",
 						jobTitle: "Frontend Engineer & Product Designer",
 						description: "Product-minded frontend engineer from Odisha, India. Building the parts of software people actually touch.",
-						sameAs: ["https://github.com/dev-chadan24", "https://www.linkedin.com/in/chandan-mahapatra"]
+						sameAs: ["https://github.com/im-chandanmahapatra", "https://www.linkedin.com/in/chandan-mahapatra"]
 					}, {
 						"@type": "WebSite",
 						name: "Chandan Mahapatra — Portfolio",
@@ -472,7 +472,7 @@ function RootComponent() {
 		}) })
 	});
 }
-var $$splitComponentImporter = () => import("./routes-kjaii8ok.mjs");
+var $$splitComponentImporter = () => import("./routes-DPnSJgzG.mjs");
 var rootRouteChildren = {
 	IndexRoute: createFileRoute("/")({
 		head: () => ({ meta: [

@@ -43,7 +43,7 @@ export const sendContactEmail = createServerFn({ method: "POST" })
       const { data, error } = await resend.batch.send([
         {
           from: "Portfolio Contact <onboarding@resend.dev>",
-          to: ["cmahapatra2400@gmail.com"], // Must be updated to verified domain in production if not using resend.dev test domain
+          to: ["chandanmahapatra2400@gmail.com"], // Must be updated to verified domain in production if not using resend.dev test domain
           subject: `New contact from ${name}`,
           replyTo: email,
           html: `<p><strong>Name:</strong> ${name}</p>

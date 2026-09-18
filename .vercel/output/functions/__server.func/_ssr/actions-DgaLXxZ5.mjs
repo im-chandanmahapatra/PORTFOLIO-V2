@@ -1,7 +1,7 @@
 import { c as createServerFn, i as TSS_SERVER_FUNCTION } from "./createServerFn-CIHAFgYl.mjs";
 import { n as string, t as object } from "../_libs/zod.mjs";
 import { t as Resend } from "../_libs/resend+standardwebhooks.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/actions-ovFf-qQJ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/actions-DgaLXxZ5.js
 var createServerRpc = (serverFnMeta, splitImportFn) => {
 	const url = "/_serverFn/" + serverFnMeta.id;
 	return Object.assign(splitImportFn, {
@@ -38,7 +38,7 @@ var sendContactEmail = createServerFn({ method: "POST" }).validator((data) => {
 		const timestamp = (/* @__PURE__ */ new Date()).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 		const { data, error } = await resend.batch.send([{
 			from: "Portfolio Contact <onboarding@resend.dev>",
-			to: ["cmahapatra2400@gmail.com"],
+			to: ["chandanmahapatra2400@gmail.com"],
 			subject: `New contact from ${name}`,
 			replyTo: email,
 			html: `<p><strong>Name:</strong> ${name}</p>

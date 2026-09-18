@@ -20,7 +20,7 @@ chandan-portfolio/
 │   │       ├── Expense Tracker.png
 │   │       ├── Trade Vault.png
 │   │       ├── Signature.png        # Handwritten signature watermark
-│   │       └── profile photo.mp4    # Portrait video (hero section)
+│   │       └── profile photo.png    # Portrait photograph (hero section)
 │   │
 │   ├── components/
 │   │   ├── ThemeProvider.tsx         # SSR-safe two-phase theme management
@@ -39,7 +39,7 @@ chandan-portfolio/
 │   │   │   ├── Contact.tsx          # Zod-validated form + confetti
 │   │   │   ├── Colophon.tsx         # Footer with Now Playing widget
 │   │   │   ├── NowPlaying.tsx       # Glass music player widget
-│   │   │   ├── Portrait.tsx         # Video portrait with glass frame
+│   │   │   ├── Portrait.tsx         # Portrait image with glass frame & 3D tilt
 │   │   │   ├── Nav.tsx              # Sticky nav with liquid pill + theme toggle
 │   │   │   ├── BackToTop.tsx        # Scroll-to-top button
 │   │   │   └── motion/              # Motion primitives

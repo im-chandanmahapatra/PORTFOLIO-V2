@@ -4,13 +4,13 @@ import { c as createServerFn, i as TSS_SERVER_FUNCTION } from "./createServerFn-
 import { n as string, r as ZodError, t as object } from "../_libs/zod.mjs";
 import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { n as useTheme } from "./ThemeProvider-yVDAGyHN.mjs";
-import { a as snapshot, i as skillEcosystem, n as projects, o as timeline, r as research, t as profile } from "./data-BJmZkLQi.mjs";
+import { a as snapshot, i as skillEcosystem, n as projects, o as timeline, r as research, t as profile } from "./data-BQZjbLAb.mjs";
 import { a as useScroll, i as useMotionValue, n as useSpring, o as motion, r as useTransform, s as AnimatePresence, t as useReducedMotion } from "../_libs/framer-motion.mjs";
 import { C as ArrowUpRight, S as ArrowUp, T as ArrowDownRight, _ as Copy, b as Check, c as Mail, f as Github, g as Download, l as LoaderCircle, m as FileText, o as Moon, r as Sun, s as Menu, t as X, u as Linkedin, y as CircleAlert } from "../_libs/lucide-react.mjs";
-import { t as getServerFnById } from "../__23tanstack-start-server-fn-resolver-CIvIH4dQ.mjs";
+import { t as getServerFnById } from "../__23tanstack-start-server-fn-resolver-vK1zhGyz.mjs";
 import { t as projectImages } from "./media-DxQncQ82.mjs";
 import { t as confetti_module_default } from "../_libs/canvas-confetti.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-kjaii8ok.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-DPnSJgzG.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var ease = [
@@ -484,7 +484,7 @@ function PortraitPlaceholder() {
 		style: { background: "linear-gradient(160deg, oklch(0.28 0.04 275) 0%, oklch(0.18 0.02 270) 55%, oklch(0.14 0.015 265) 100%)" }
 	});
 }
-var profile_photo_default = "/assets/profile%20photo-DZg2KCY4.mp4";
+var profile_photo_default = "/assets/profile%20photo-DdvCFEWb.png";
 var Signature_default = "/assets/Signature-DyGnGP0L.png";
 /**
 * Hero — desktop pairs a text column with a portrait anchor.

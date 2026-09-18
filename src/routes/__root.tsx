@@ -140,7 +140,7 @@ function RootShell({ children }: { children: ReactNode }) {
         jobTitle: "Frontend Engineer & Product Designer",
         description: "Product-minded frontend engineer from Odisha, India. Building the parts of software people actually touch.",
         sameAs: [
-          "https://github.com/dev-chadan24",
+          "https://github.com/im-chandanmahapatra",
           "https://www.linkedin.com/in/chandan-mahapatra"
         ]
       },

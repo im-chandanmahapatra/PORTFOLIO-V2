@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { Mail, Linkedin, Github, ArrowDownRight, Download } from "lucide-react";
 import { profile } from "./data";
 import { Portrait } from "./Portrait";
-import { profileVideo, signatureImg } from "./media";
+import { profileImg, signatureImg } from "./media";
 import { ease, useScrollDissolve, useMagnetic } from "../../lib/motion";
 
 /**
@@ -122,7 +122,7 @@ export function Hero() {
           }}
           className="md:hidden mb-10"
         >
-          <Portrait src={profileVideo} />
+          <Portrait src={profileImg} />
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -191,7 +191,7 @@ export function Hero() {
             className="hidden md:block lg:col-span-5"
           >
             <motion.div style={{ x: shouldReduceMotion ? 0 : portraitX, y: shouldReduceMotion ? 0 : portraitY }}>
-              <Portrait src={profileVideo} />
+              <Portrait src={profileImg} />
             </motion.div>
           </motion.div>
         </div>
