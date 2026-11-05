@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import { Mail, Linkedin, Github, ArrowDownRight, Download } from "lucide-react";
 import { profile } from "./data";
 import { Portrait } from "./Portrait";
+import { SignatureStage } from "./SignatureStage";
 import { profileImg, signatureImg } from "./media";
 import { ease, useScrollDissolve, useMagnetic } from "../../lib/motion";
 
@@ -101,6 +102,9 @@ export function Hero() {
           style={{ filter: "var(--signature-filter)" }}
         />
       </motion.div>
+
+      {/* 3D signature — desktop + WebGL only; otherwise the watermark above shows. */}
+      <SignatureStage className="absolute left-[4%] top-[20%] w-[min(74vw,980px)] aspect-[2/1] opacity-[0.32] pointer-events-none" />
 
       <div className="relative w-full max-w-7xl mx-auto">
         <motion.p

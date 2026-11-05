@@ -57,22 +57,24 @@
 /* Dark — deep graphite, warm charcoal, elegant contrast. Premium depth. */
 :root,
 .dark {
-  --bg-deep: oklch(0.115 0.016 258);      /* near-black, warm tint */
-  --bg:      oklch(0.138 0.018 258);
-  --surface: oklch(0.195 0.014 260);
-  --elevated: oklch(0.230 0.016 258);
-  --elevated-2: oklch(0.268 0.020 256);
-  --border: oklch(0.285 0.016 258);
-  --border-strong: oklch(0.38 0.018 258);
-  --text: oklch(0.955 0.007 258);          /* not pure white — warm off-white */
-  --text-muted: oklch(0.70 0.022 268);    /* cool silver mist */
-  --text-subtle: oklch(0.555 0.014 262);  /* dimmer silver */
-  --accent: oklch(0.795 0.095 218);       /* refined cyan-blue */
-  --accent-soft: oklch(0.715 0.055 220);
+  /* Indigo (B) — Pattachitra-inspired: indigo ground, cream ink,
+     vermilion accent, turmeric secondary. */
+  --bg-deep: oklch(0.135 0.040 268);      /* deepest indigo */
+  --bg:      oklch(0.165 0.045 268);      /* Pattachitra indigo */
+  --surface: oklch(0.220 0.050 266);
+  --elevated: oklch(0.270 0.050 264);
+  --elevated-2: oklch(0.320 0.050 262);
+  --border: oklch(0.340 0.045 262);
+  --border-strong: oklch(0.450 0.050 262);
+  --text: oklch(0.960 0.015 85);          /* cream ink */
+  --text-muted: oklch(0.840 0.028 80);    /* warm parchment */
+  --text-subtle: oklch(0.775 0.030 78);   /* dimmed parchment, AA on indigo */
+  --accent: oklch(0.700 0.170 35);        /* vermilion, lifted for text AA */
+  --accent-soft: oklch(0.820 0.130 85);   /* turmeric */
   --glow: color-mix(in oklab, var(--accent) 12%, transparent);
   --glow-strong: color-mix(in oklab, var(--accent) 22%, transparent);
-  --focus: oklch(0.795 0.095 218);
-  --danger: oklch(0.64 0.22 25);
+  --focus: oklch(0.700 0.170 35);
+  --danger: oklch(0.620 0.210 22);
 
   --glass-bg: color-mix(in oklab, var(--surface) 52%, transparent);
   --glass-blur: blur(24px) saturate(160%);
