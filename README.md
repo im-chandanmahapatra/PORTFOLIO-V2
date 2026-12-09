@@ -1,153 +1,63 @@
-# Chandan Mahapatra — Portfolio
+# The World of Chandan — A Digital Atelier
 
-A handcrafted engineering portfolio built with **React 19**, **TanStack Start**, and **Framer Motion**. Designed with editorial typography, OKLCH color science, and platform-adaptive materials.
+A reference-driven portfolio for Chandan Mahapatra: an illustrated atelier, authentic portrait, interactive landscape, selected products, research notebook and original OREO companion.
 
-**[chandanmahapatra.com](https://chandanmahapatra.com)**
+Built with React 19, TypeScript, TanStack Start/Router, Vite and Nitro. The existing Vercel deployment target is retained. Motion uses CSS transforms and layered SVG; there is no required WebGL or video download.
 
----
+## Run locally
 
-## Architecture
+Use Node.js 22.12+ and npm with the checked-in lockfile.
 
-```
-src/
-├── assets/Images/          # Project screenshots, portrait photo, signature
-├── components/
-│   ├── portfolio/          # Domain components (Hero, Work, Skills, About, etc.)
-│   │   ├── data.ts         # Single source of truth — all project/profile data
-│   │   ├── media.ts        # Centralized Vite image imports
-│   │   └── motion/         # Motion primitives
-│   ├── ui/                 # Shared primitives (Reveal, SectionMark, etc.)
-│   └── ThemeProvider.tsx   # SSR-safe two-phase theme management
-├── hooks/                  # usePlatformDetect (iOS/macOS/Windows/Android)
-├── lib/                    # Motion utilities, easing curves, scroll hooks
-├── routes/
-│   ├── __root.tsx          # HTML shell, fonts, JSON-LD, theme script
-│   ├── index.tsx           # Home — Intro → Hero → Work → Skills → About → etc.
-│   └── work.$slug.tsx      # Dynamic case study pages
-├── server/                 # Server actions (contact form via Resend)
-└── styles.css              # Design system — OKLCH tokens, utilities, keyframes
+```sh
+npm ci
+npm run dev
 ```
 
-## Technology Stack
+Open **http://localhost:3000**. No API key is needed to browse the portfolio or use OREO.
 
-| Layer | Technology |
-|-------|-----------|
-| Framework | [TanStack Start](https://tanstack.com/start) (React 19 + SSR) |
-| Styling | [Tailwind CSS v4](https://tailwindcss.com) + vanilla CSS custom properties |
-| Animation | [Framer Motion](https://www.framer.com/motion/) |
-| Smooth Scroll | [Lenis](https://lenis.darkroom.engineering/) |
-| Icons | [Lucide React](https://lucide.dev) |
-| Email | [Resend](https://resend.com) |
-| Validation | [Zod](https://zod.dev) |
-| Deploy | [Vercel](https://vercel.com) (Edge Network) |
-| Build | [Vite 8](https://vite.dev) + [Nitro](https://nitro.unjs.io) |
-
-## Features
-
-### Design System
-- **OKLCH color science** — perceptually uniform, theme-aware tokens
-- **Two themes** — warm dark (default) + editorial cream light
-- **Platform-adaptive glass** — iOS liquid glass, macOS vibrancy, Windows Mica, Android Material You
-- **Film grain overlay** — SVG fractal noise for tactile depth
-- **450ms luxury theme transitions** with smooth OKLCH interpolation
-
-### Typography
-- **Fraunces** — editorial display face with optical sizing
-- **Inter Tight** — body text, engineered for UI density
-- **JetBrains Mono** — code and technical labels
-- Responsive fluid type via `clamp()` functions
-
-### Motion
-- **Cinematic intro** — 3-scene dissolve sequence with skip handler
-- **Solar system skills** — CSS orbital animations with Kepler-inspired speed ratios
-- **Spring-physics navigation** — Framer Motion `layoutId` liquid pill
-- **Scroll reveals** — intersection-triggered entry animations
-- **Cursor parallax** — hero portrait follows mouse with spring damping
-- **Reduced motion** — full `prefers-reduced-motion` support
-
-### Engineering
-- **SSR-safe hydration** — two-phase theme initialization eliminates mismatch warnings
-- **Zero TypeScript errors** — strict mode compilation
-- **Server actions** — Zod-validated contact form with Resend integration
-- **Lazy loading** — images use `loading="lazy"` + skeleton states
-- **Command palette** — Cmd+K quick navigation
-
-### SEO & Metadata
-- JSON-LD structured data (Person + WebSite schemas)
-- OpenGraph + Twitter Card meta tags on every route
-- Canonical URLs, sitemap.xml, robots.txt, humans.txt
-- Web manifest for PWA-like installation
-
-### Security
-- Content Security Policy (CSP)
-- HSTS with preload (2-year max-age)
-- X-Frame-Options: DENY
-- Referrer-Policy: strict-origin-when-cross-origin
-- Permissions-Policy (camera, microphone, geolocation disabled)
-
-## Performance
-
-- Vite code splitting with dynamic imports
-- Hashed asset filenames with immutable cache headers
-- Google Fonts preloaded as stylesheets
-- Minimal JavaScript — no heavy charting libraries on the main page
-- `will-change` hints on animated elements for GPU compositing
-
-## Accessibility
-
-- WCAG AA color contrast across both themes
-- Full keyboard navigation with visible focus indicators
-- Semantic HTML5 with proper heading hierarchy
-- ARIA labels on all interactive elements
-- `prefers-reduced-motion` respected globally
-- Touch targets ≥ 44px on mobile
-
-## Development
-
-### Prerequisites
-- Node.js 18+
-- npm 9+
-
-### Setup
-
-```bash
-git clone https://github.com/im-chandanmahapatra/portfolio-v2.git
-cd portfolio-v2
-npm install
-cp .env.example .env    # Add your Resend API key
-npm run dev             # http://localhost:3000
+```sh
+npm run typecheck
+npm run lint
+npm run build
+npm run preview -- --host 127.0.0.1 --port 4173
 ```
 
-### Scripts
+The production build writes `.vercel/output`. Preview uses the compiled build. No deployment is performed by these commands.
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Production build |
-| `npm run preview` | Preview production build |
-| `npm run lint` | Run ESLint |
-| `npm run format` | Format with Prettier |
+## Contact setup
 
-### Environment Variables
+Copy `.env.example` to `.env` and configure `RESEND_API_KEY` only if server-side contact delivery is needed. Set `CONTACT_FROM_EMAIL` to an approved sender after verifying the domain with Resend. Keep credentials out of client-side `VITE_` variables and source control.
 
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `RESEND_API_KEY` | Yes | API key from [resend.com](https://resend.com/api-keys) for contact form |
+The contact form validates input, escapes email HTML, limits repeat submissions per process and exposes a direct-email fallback when delivery fails. A production multi-instance abuse limit would require durable storage. Real email delivery was not exercised during the redesign; browser QA intercepted submission requests.
 
-## Deployment
+## Content and structure
 
-This project is configured for **Vercel** deployment:
+```text
+src/components/atelier/      Homepage, OREO, guide, contact form, research content
+src/components/portfolio/    Retained profile/project/research source data
+src/routes/                 Home, project case studies, research detail routes
+src/server/actions.ts       Server-side contact delivery
+src/styles.css              Tokens and component styling
+src/styles/responsive.css   Responsive layouts and motion preferences
+src/assets/Images/          Original photographs and project artwork (preserved)
+src/assets/v2/              Existing optimized image derivatives
+public/assets/atelier/     Original environments, CM identity, paper texture
+docs/atelier/               Audit, design, assets, architecture and QA evidence
+output/playwright/          Screenshots and Lighthouse reports
+```
 
-1. Connect the GitHub repository to Vercel
-2. Set `RESEND_API_KEY` in Vercel environment variables
-3. Deploy — Vercel auto-detects TanStack Start + Nitro
+Edit profile, education and project facts in `src/components/portfolio/data.ts`. Edit the four notebook entries in `src/components/atelier/content.ts`. The site's current canonical origin is `https://dev-chandan-portfolio.vercel.app`; update root/route metadata, sitemap and robots together when changing domains.
 
-The `vercel.json` includes security headers, cache policies, and URL cleanup.
+OREO is a clearly labelled **local portfolio guide with predefined answers**. No language model, microphone or external chat service is connected. Its character is original SVG and its questions never leave the browser.
 
-## License
+## Verification and limits
 
-This is a personal portfolio. The code structure and design system are open for learning and reference. Project content and personal assets remain property of Chandan Mahapatra.
+All eleven requested viewport widths were checked for horizontal overflow. Five project routes, four research routes, mobile navigation, guide interactions, PDF access and reduced motion were verified. Production imagery and all local font families load.
 
----
+Lighthouse accessibility, best-practices and SEO scores were 100 in the recorded desktop/mobile audits. Performance was below the requested target: 51–56 mobile and 63 desktop with simulated throttling. Desktop LCP was 1.3 s; mobile LCP was 3.3–3.8 s. These are local lab measurements, not field results. The project must not be described as achieving a 90+ performance score or the requested 98/100 design target.
 
-Built with care in Odisha, India.
+See [QA](docs/atelier/quality-assurance.md), [visual comparison and weighted assessment](docs/atelier/visual-fidelity-report.md), [asset manifest and generation prompts](docs/atelier/asset-manifest.md), and [architecture](docs/atelier/architecture.md). The weighted editorial assessment is **80/100**; performance and richer cinematic layering remain the main gaps.
+
+A safe copy of the original dirty working source is retained locally in ignored `docs/atelier/baseline/`. Original photographs and prior documentation were not overwritten. Nothing was committed, pushed or deployed.
+
+Personal photographs and project materials remain their owners' property. Font and icon licenses remain with their packages. The original generated environments and code-drawn CM/OREO assets were created for this portfolio; no external reference-site artwork is bundled.

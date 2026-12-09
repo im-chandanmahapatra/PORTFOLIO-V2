@@ -25,15 +25,7 @@ export const snapshot: { label: string; items: string[] }[] = [
   },
   {
     label: "Learning",
-    items: [
-      "LLMs",
-      "Agentic AI",
-      "RAG",
-      "LoRA",
-      "MCP",
-      "Prompt Engineering",
-      "AI Workflows",
-    ],
+    items: ["LLMs", "Agentic AI", "RAG", "LoRA", "MCP", "Prompt Engineering", "AI Workflows"],
   },
   {
     label: "Working With",
@@ -44,8 +36,6 @@ export const snapshot: { label: string; items: string[] }[] = [
     items: ["Jeypore, Odisha", "Open to Remote Opportunities"],
   },
 ];
-
-
 
 export interface TimelineEntry {
   year: string;
@@ -107,7 +97,6 @@ export const timeline: TimelineEntry[] = [
   },
 ];
 
-
 export const education = [
   {
     year: "2022 – 2025",
@@ -166,29 +155,38 @@ export const projects: Project[] = [
     status: "in-progress",
     featured: true,
     thesis: "Bridging the gap between simple trade journals and complex Bloomberg-style terminals.",
-    overview: "An institutional-grade journal and market intelligence platform for retail traders. It seamlessly integrates trade logging, AI-driven performance coaching, and deep market context.",
-    problem: "Retail traders often lose money due to a lack of discipline and emotional 'revenge trading.' Existing journals record PnL but fail to provide contextual market analysis or personalized coaching.",
-    whyBuilt: "To become the ultimate operating system for independent traders, empowering them with data-driven insights to reduce emotional trading and improve win rates consistently.",
+    overview:
+      "An institutional-grade journal and market intelligence platform for retail traders. It seamlessly integrates trade logging, AI-driven performance coaching, and deep market context.",
+    problem:
+      "Retail traders often lose money due to a lack of discipline and emotional 'revenge trading.' Existing journals record PnL but fail to provide contextual market analysis or personalized coaching.",
+    whyBuilt:
+      "To become the ultimate operating system for independent traders, empowering them with data-driven insights to reduce emotional trading and improve win rates consistently.",
     role: "Full-stack architecture. UI/UX design, state management, and mocked backend integration.",
-    challenges: "Building a Bloomberg-inspired intelligence hub featuring interactive charts, sector heatmaps, market breadth indicators, and an economic calendar without dropping frames.",
-    solutions: "Leveraged Zustand for unidirectional data flow, Recharts for dense data visualization, and implemented a custom Tailwind design system mapping to semantic CSS variables.",
-    deployment: "Vite build deployed on Vercel. Currently operates on a mocked in-memory server with simulated JWT authentication and local storage persistence.",
-    learnings: "Tree shaking and memoization are critical. Expensive calculations like PnL summaries and chart data parsing must be wrapped in useMemo to maintain perfect layout fidelity across responsive breakpoints.",
-    future: "Connect to live market data websockets, implement a Node.js API with PostgreSQL, and integrate real LLM endpoints (OpenAI/Anthropic) for the AI Coach.",
+    challenges:
+      "Building a Bloomberg-inspired intelligence hub featuring interactive charts, sector heatmaps, market breadth indicators, and an economic calendar without dropping frames.",
+    solutions:
+      "Leveraged Zustand for unidirectional data flow, Recharts for dense data visualization, and implemented a custom Tailwind design system mapping to semantic CSS variables.",
+    deployment:
+      "Vite build deployed on Vercel. Currently operates on a mocked in-memory server with simulated JWT authentication and local storage persistence.",
+    learnings:
+      "Tree shaking and memoization are critical. Expensive calculations like PnL summaries and chart data parsing must be wrapped in useMemo to maintain perfect layout fidelity across responsive breakpoints.",
+    future:
+      "Connect to live market data websockets, implement a Node.js API with PostgreSQL, and integrate real LLM endpoints (OpenAI/Anthropic) for the AI Coach.",
     tech: ["React", "TypeScript", "Zustand", "Tailwind CSS", "Recharts", "Framer Motion"],
     descriptors: ["Featured product · 2026", "Fintech · analytics"],
     highlights: [
       "Intelligent Trade Journal with automatic tagging and execution quality rating.",
       "AI Coach (Lunar AI) for personalized LLM-driven performance insights.",
       "Analytics Dashboard with real-time metrics on win rate, profit factor, and drawdown.",
-      "Market & News Hub with interactive macro charts and economic calendars."
+      "Market & News Hub with interactive macro charts and economic calendars.",
     ],
     github: "https://github.com/Pritam-Pattanaik/journal",
     githubRepo: "Pritam-Pattanaik/journal",
     keyLearning: {
       quote: "A premium tool must feel responsive, even when the data is heavy.",
-      description: "Building TradeVault taught me that performance is a feature. Traders rely on split-second decisions; if the UI stutters during a chart render, trust is lost immediately."
-    }
+      description:
+        "Building TradeVault taught me that performance is a feature. Traders rely on split-second decisions; if the UI stutters during a chart render, trust is lost immediately.",
+    },
   },
   {
     slug: "doseloop",
@@ -198,8 +196,7 @@ export const projects: Project[] = [
     year: "2026",
     status: "completed",
     featured: true,
-    thesis:
-      "Most medication apps yell. DoseLoop is trying to be the one that doesn't.",
+    thesis: "Most medication apps yell. DoseLoop is trying to be the one that doesn't.",
     overview:
       "A calm medication companion for people who take multiple prescriptions daily. Focused on trust, adherence, and small moments of clarity.",
     problem:
@@ -379,8 +376,6 @@ export const research = {
     },
   ],
 } as const;
-
-
 
 // Skill ecosystem — three honest clusters for the orbital view.
 export interface SkillNode {

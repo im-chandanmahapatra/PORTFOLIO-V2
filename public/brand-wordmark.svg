@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 44" fill="none" role="img" aria-label="Chandan Mahapatra — Editorial Wordmark">
+  <!-- Concept 1: Editorial Wordmark with optical aperture mark + structured surname lockup -->
+  <g stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Subtle registration tick -->
+    <path d="M18 11 H6 V33 H18" />
+    <path d="M23 11 V15" stroke="#B75C3D" />
+  </g>
+  <text x="34" y="25" fill="currentColor" font-family="'Manrope', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.03em">CHANDAN</text>
+  <text x="129" y="25" fill="#B75C3D" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="21" letter-spacing="0.01em">Mahapatra</text>
+  <line x1="34" y1="32" x2="215" y2="32" stroke="currentColor" stroke-opacity="0.22" stroke-width="0.75" />
+  <text x="34" y="40" fill="currentColor" fill-opacity="0.62" font-family="'IBM Plex Mono', monospace" font-size="7.5" letter-spacing="0.18em">JEYPORE · SYSTEMS &amp; INTERFACES</text>
+</svg>

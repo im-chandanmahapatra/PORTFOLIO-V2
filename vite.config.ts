@@ -9,16 +9,16 @@ export default defineConfig({
   plugins: [
     tanstackStart(),
     nitro({
-      preset: 'vercel'
+      preset: "vercel",
     }),
     react(),
-    tailwindcss()
+    tailwindcss(),
   ],
   resolve: {
     // Vite now supports tsconfig paths natively
   },
   server: {
     host: true,
-    port: 3000
-  }
+    port: 3000,
+  },
 });

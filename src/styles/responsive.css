@@ -1,0 +1,1584 @@
+@media (min-width: 1600px) {
+  .hero {
+    min-height: 590px;
+  }
+  .hero-copy {
+    padding-top: 65px;
+  }
+  .hero h1 {
+    font-size: 78px;
+  }
+  .hero-intro {
+    font-size: 16px;
+  }
+  .world {
+    height: 430px;
+  }
+  .destinations {
+    top: 70px;
+  }
+  .project-visual {
+    height: 290px;
+  }
+  .product-device img {
+    height: 180px;
+  }
+  .lab-section {
+    min-height: 340px;
+  }
+  .about-photo {
+    height: 290px;
+  }
+}
+@media (max-width: 1200px) {
+  .header-inner {
+    padding: 12px 34px;
+    gap: 16px;
+  }
+  .brand {
+    gap: 17px;
+  }
+  .brand > span {
+    font-size: 12px;
+    padding-left: 17px;
+    letter-spacing: 0.22em;
+  }
+  .site-header nav {
+    gap: 23px;
+    font-size: 12px;
+  }
+  .page-shell {
+    padding: 0 28px;
+  }
+  .hero {
+    min-height: 475px;
+  }
+  .hero-copy {
+    padding: 38px 0 25px 25px;
+  }
+  .hero h1 {
+    font-size: 5.05vw;
+  }
+  .hero-eyebrow {
+    font-size: 8px;
+    gap: 8px;
+    letter-spacing: 0.15em;
+    margin-bottom: 23px;
+  }
+  .hero-intro {
+    font-size: 13px;
+    max-width: 330px;
+    padding-right: 18px;
+  }
+  .hero-actions {
+    gap: 10px;
+  }
+  .hero-actions .button {
+    font-size: 11px;
+    padding: 10px 17px;
+  }
+  .hero-oreo {
+    width: 158px;
+    left: -35px;
+    bottom: 7px;
+  }
+  .portrait-mount {
+    right: 10%;
+    width: 43%;
+    top: 19%;
+    height: 68%;
+  }
+  .world {
+    height: 350px;
+  }
+  .world-intro {
+    padding: 27px 0 20px 29px;
+    width: 245px;
+  }
+  .world-intro h2 {
+    font-size: 57px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 11px;
+    max-width: 190px;
+  }
+  .world-oreo {
+    width: 160px;
+    left: 27%;
+  }
+  .destinations {
+    left: 46%;
+    right: 4%;
+    gap: 19px;
+    top: 60px;
+  }
+  .destination {
+    padding: 16px 12px 20px;
+    min-height: 156px;
+  }
+  .destination h3 {
+    font-size: 29px;
+  }
+  .destination p {
+    font-size: 10px;
+  }
+  .identity-strip > span {
+    font-size: 9px;
+    gap: 9px;
+    padding: 0 10px;
+  }
+  .project-visual {
+    height: 230px;
+    padding: 65px 18px 20px;
+  }
+  .product-device img {
+    height: 145px;
+  }
+  .project-body {
+    padding: 20px 22px 22px;
+    min-height: 195px;
+  }
+  .project-body h3 {
+    font-size: 31px;
+  }
+  .project-body p {
+    font-size: 11px;
+  }
+  .round-arrow {
+    right: 20px;
+    bottom: 24px;
+    width: 33px;
+    height: 33px;
+  }
+  .all-work {
+    right: 0;
+    font-size: 10px;
+    padding: 8px 15px;
+  }
+  .lab-copy {
+    padding: 26px 0 22px 28px;
+  }
+  .lab-copy h2 {
+    font-size: 33px;
+  }
+  .lab-copy h2 em {
+    font-size: 29px;
+  }
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 11px;
+    max-width: 280px;
+  }
+  .lab-oreo {
+    left: 40%;
+    width: 160px;
+  }
+  .lab-notes {
+    padding: 28px 24px 28px 28%;
+    gap: 12px;
+  }
+  .lab-note {
+    padding: 12px 10px;
+    min-height: 109px;
+  }
+  .lab-note h3 {
+    font-size: 18px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 7px;
+  }
+  .note-diagram {
+    font-size: 5px;
+  }
+  .about-copy h2 {
+    font-size: 42px;
+  }
+  .about-copy > p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .about-note > p {
+    font-size: 26px;
+  }
+  .about-photo {
+    height: 240px;
+  }
+  .capability {
+    grid-template-columns: 43% 57%;
+  }
+  .capability > div:last-child {
+    padding: 12px 9px 10px 12px;
+  }
+  .capability p {
+    font-size: 8px;
+  }
+  .capability h3 {
+    font-size: 30px;
+  }
+  .tiny-tags {
+    gap: 3px;
+  }
+  .tiny-tags span {
+    font-size: 5px;
+    padding: 2px 4px;
+  }
+  .contact-section {
+    padding: 35px 5%;
+    grid-template-columns: 43% 57%;
+  }
+  .contact-copy > p {
+    font-size: 11px;
+  }
+  .contact-links .button {
+    font-size: 9px;
+    padding: 7px 13px;
+    gap: 8px;
+  }
+  .site-footer {
+    gap: 20px;
+    padding: 10px 4%;
+  }
+  .site-footer > span {
+    font-size: 7px;
+    gap: 6px;
+  }
+}
+@media (max-width: 950px) {
+  .header-inner {
+    height: 80px;
+    padding: 10px 28px;
+  }
+  .brand img {
+    width: 48px;
+    height: 48px;
+  }
+  .brand > span {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+  }
+  .site-header nav {
+    gap: 18px;
+    font-size: 11px;
+  }
+  .nav-cta {
+    padding: 9px 13px;
+    font-size: 10px;
+  }
+  .hero {
+    min-height: 425px;
+  }
+  .hero-copy {
+    padding: 30px 0 25px 15px;
+  }
+  .hero h1 {
+    font-size: 5.1vw;
+    margin-bottom: 20px;
+  }
+  .hero-eyebrow {
+    font-size: 6px;
+    gap: 7px;
+  }
+  .hero-intro {
+    font-size: 11px;
+  }
+  .hero-actions {
+    gap: 8px;
+  }
+  .hero-actions .button {
+    font-size: 10px;
+    padding: 8px 13px;
+    gap: 7px;
+  }
+  .hero-footnote {
+    font-size: 8px;
+    margin-top: 20px;
+  }
+  .hero-oreo {
+    width: 130px;
+    left: -25px;
+  }
+  .oreo-bubble {
+    font-size: 8px;
+    left: 0;
+    top: -8px;
+  }
+  .portrait-mount {
+    width: 45%;
+    right: 8%;
+    height: 67%;
+    padding: 6px 6px 45px;
+  }
+  .portrait-caption {
+    font-size: 6px;
+  }
+  .portrait-caption span {
+    font-size: 21px;
+  }
+  .identity-strip > span {
+    font-size: 8px;
+    gap: 7px;
+    padding: 0 8px;
+  }
+  .identity-strip svg {
+    width: 17px;
+  }
+  .identity-strip {
+    min-height: 49px;
+  }
+  .world {
+    height: 315px;
+  }
+  .world-intro {
+    padding: 24px 0 20px 25px;
+    width: 220px;
+  }
+  .world-intro h2 {
+    font-size: 51px;
+  }
+  .world-intro .eyebrow {
+    font-size: 8px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 10px;
+    max-width: 163px;
+  }
+  .world-oreo {
+    width: 130px;
+    left: 28%;
+  }
+  .destinations {
+    left: 45%;
+    right: 3%;
+    gap: 15px;
+    top: 60px;
+  }
+  .destination {
+    min-height: 146px;
+    padding: 14px 10px 20px;
+  }
+  .destination h3 {
+    font-size: 26px;
+  }
+  .destination p {
+    font-size: 8px;
+  }
+  .destination svg {
+    width: 24px;
+    height: 24px;
+  }
+  .journey-path {
+    bottom: 20px;
+  }
+  .project-visual {
+    height: 190px;
+    padding: 60px 12px 20px;
+  }
+  .product-device img {
+    height: 110px;
+  }
+  .project-tags {
+    top: 17px;
+    left: 16px;
+    gap: 5px;
+  }
+  .project-tags span {
+    font-size: 8px;
+    padding: 2px 8px;
+  }
+  .project-body {
+    padding: 19px 17px 22px;
+    min-height: 180px;
+  }
+  .project-body h3 {
+    font-size: 27px;
+    gap: 9px;
+  }
+  .project-body h3 svg {
+    width: 22px;
+  }
+  .project-body p {
+    font-size: 10px;
+    padding-right: 24px;
+  }
+  .project-status {
+    font-size: 6px;
+  }
+  .round-arrow {
+    right: 15px;
+    bottom: 22px;
+    width: 28px;
+    height: 28px;
+  }
+  .round-arrow svg {
+    width: 18px;
+  }
+  .heading-center h2 {
+    font-size: 45px;
+  }
+  .section-heading {
+    min-height: 88px;
+  }
+  .all-work {
+    bottom: 9px;
+    font-size: 9px;
+    min-height: 35px;
+    padding: 7px 12px;
+  }
+  .section-heading .eyebrow {
+    font-size: 8px;
+  }
+  .lab-section {
+    min-height: 280px;
+  }
+  .lab-copy {
+    padding: 23px 0 20px 24px;
+  }
+  .lab-copy h2 {
+    font-size: 28px;
+  }
+  .lab-copy h2 em {
+    font-size: 25px;
+  }
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 10px;
+    max-width: 240px;
+  }
+  .lab-copy .eyebrow {
+    font-size: 7px;
+  }
+  .lab-oreo {
+    left: 40%;
+    width: 125px;
+  }
+  .lab-notes {
+    padding: 23px 18px 23px 27%;
+    gap: 10px;
+  }
+  .lab-note h3 {
+    font-size: 16px;
+  }
+  .lab-note small {
+    font-size: 6px;
+  }
+  .lab-note > svg {
+    width: 17px;
+    margin-right: 5px;
+  }
+  .note-diagram {
+    white-space: normal;
+  }
+  .about-copy {
+    padding-right: 18px;
+  }
+  .about-copy h2 {
+    font-size: 36px;
+  }
+  .about-copy > p:not(.eyebrow) {
+    font-size: 10px;
+  }
+  .about-photo {
+    height: 222px;
+  }
+  .about-note {
+    padding: 5px 8px 10px 18px;
+  }
+  .about-note > p {
+    font-size: 24px;
+  }
+  .education-pill {
+    font-size: 8px;
+    padding: 4px 10px;
+    gap: 7px;
+  }
+  .about-photo figcaption {
+    font-size: 17px;
+  }
+  .capability-grid {
+    gap: 12px;
+  }
+  .capability > div:last-child {
+    padding-left: 9px;
+  }
+  .capability h3 {
+    font-size: 27px;
+  }
+  .capability p {
+    font-size: 8px;
+  }
+  .capability-image > svg {
+    width: 60px;
+  }
+  .capability > div:last-child > svg {
+    width: 23px;
+    height: 23px;
+  }
+  .contact-heading h2 {
+    font-size: 43px;
+  }
+  .contact-copy {
+    padding-left: 22px;
+  }
+  .contact-links {
+    gap: 7px;
+  }
+  .contact-links .button {
+    font-size: 8px;
+    min-height: 34px;
+    padding: 7px 10px;
+  }
+  .contact-links .button svg {
+    width: 15px;
+  }
+  .site-footer > span {
+    display: none;
+  }
+  .site-footer small {
+    font-size: 8px;
+  }
+}
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+  .page-shell {
+    padding: 0 18px;
+  }
+  .header-inner {
+    height: 74px;
+    padding: 9px 21px;
+  }
+  .brand {
+    gap: 13px;
+  }
+  .brand img {
+    width: 43px;
+    height: 46px;
+  }
+  .brand > span {
+    font-size: 9px;
+    padding-left: 14px;
+    letter-spacing: 0.2em;
+  }
+  .menu-toggle {
+    display: grid;
+    width: 38px;
+    height: 38px;
+  }
+  .site-header nav {
+    display: none;
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    top: 70px;
+    flex-direction: column;
+    align-items: stretch;
+    background: #faf5eb;
+    border: 1px solid #cbae8c;
+    border-radius: 16px;
+    padding: 17px 24px;
+    gap: 2px;
+    box-shadow: 0 15px 25px #281e1922;
+    font-size: 15px;
+  }
+  .site-header nav.is-open {
+    display: flex;
+  }
+  .site-header nav > a:not(.button) {
+    padding: 13px 4px;
+  }
+  .site-header nav .nav-cta {
+    margin-top: 10px;
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .hero-copy {
+    padding: 35px 8px 28px;
+  }
+  .hero h1 {
+    font-size: clamp(39px, 8.7vw, 61px);
+    width: 100%;
+    line-height: 1.03;
+    margin-bottom: 21px;
+  }
+  .hero-eyebrow {
+    font-size: 7px;
+    gap: 10px;
+    letter-spacing: 0.16em;
+    margin-bottom: 24px;
+  }
+  .hero-intro {
+    font-size: 12px;
+    line-height: 1.75;
+    max-width: 440px;
+    padding: 0;
+    margin-bottom: 21px;
+  }
+  .hero-actions {
+    gap: 12px;
+  }
+  .hero-actions .button {
+    font-size: 11px;
+    padding: 11px 18px;
+    min-height: 44px;
+  }
+  .hero-footnote {
+    font-size: 8px;
+    margin-top: 19px;
+  }
+  .hero-art {
+    height: 350px;
+    margin: 0 0 0 16px;
+    border-radius: 75px 12px 12px 12px;
+  }
+  .portrait-mount {
+    right: 13%;
+    width: 39%;
+    top: 15%;
+    height: 73%;
+    padding: 7px 7px 40px;
+  }
+  .portrait-caption {
+    font-size: 7px;
+  }
+  .hero-oreo {
+    width: 145px;
+    left: -31px;
+    bottom: 5px;
+  }
+  .companion-caption {
+    margin-left: 24px;
+    font-size: 9px;
+    width: 100px;
+    margin-top: -9px;
+  }
+  .oreo-bubble {
+    left: 12px;
+    top: 1px;
+  }
+  .scene-label {
+    font-size: 6px;
+    right: 12px;
+    bottom: 10px;
+  }
+  .identity-strip {
+    border-radius: 15px;
+    margin: 17px 0 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 0;
+    padding: 8px 10px;
+    min-height: 0;
+  }
+  .identity-strip > span {
+    justify-content: flex-start;
+    font-size: 8px;
+    padding: 8px 6px;
+    gap: 8px;
+  }
+  .identity-strip > span + span {
+    border: 0;
+  }
+  .identity-strip > span:nth-child(even) {
+    border-left: 1px solid #ccb18f;
+  }
+  .identity-strip > span:last-child {
+    grid-column: 1/-1;
+    justify-content: center;
+    border-top: 1px solid #d7c2a6;
+    padding-top: 10px;
+    margin-top: 4px;
+  }
+  .world {
+    height: 570px;
+    margin: 0 -4px;
+    border-radius: 23px 23px 35px 35px;
+    overflow: hidden;
+  }
+  .world > .scene img {
+    object-position: 58% center;
+  }
+  .world:after {
+    background: linear-gradient(180deg, #faf1df 0%, #faf1dff5 20%, #faf1dfbb 40%, transparent 67%);
+  }
+  .world-intro {
+    padding: 30px 25px;
+    width: 100%;
+    z-index: 2;
+  }
+  .world-intro .eyebrow {
+    font-size: 8px;
+  }
+  .world-intro h2 {
+    font-size: 59px;
+    line-height: 0.92;
+    margin: 10px 0 14px;
+  }
+  .world-intro p:not(.eyebrow) {
+    max-width: 210px;
+    font-size: 11px;
+  }
+  .ornament {
+    margin-top: 12px;
+    font-size: 12px;
+  }
+  .world-oreo {
+    left: auto;
+    right: 5%;
+    width: 125px;
+    bottom: auto;
+    top: 126px;
+    z-index: 3;
+  }
+  .destinations {
+    left: 7%;
+    right: 7%;
+    top: auto;
+    bottom: 70px;
+    gap: 10px;
+    z-index: 4;
+    align-items: center;
+  }
+  .destination {
+    min-height: 160px;
+    padding: 20px 10px 25px;
+    flex: 1;
+  }
+  .destination-1 {
+    margin-top: -42px;
+  }
+  .destination-2 {
+    margin-top: -83px;
+  }
+  .destination h3 {
+    font-size: 26px;
+  }
+  .destination p {
+    font-size: 8px;
+  }
+  .journey-path {
+    left: 3%;
+    width: 95%;
+    bottom: 41px;
+    height: 110px;
+  }
+  .world-coordinate {
+    right: 22px;
+    bottom: 20px;
+    font-size: 6px;
+  }
+  .work-section {
+    padding-top: 29px;
+  }
+  .section-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 22px;
+  }
+  .section-heading h2 {
+    font-size: 47px;
+    margin-top: 8px;
+  }
+  .section-heading .eyebrow {
+    font-size: 8px;
+  }
+  .ruled:before,
+  .ruled:after {
+    width: 36px;
+    margin: 0 8px;
+  }
+  .all-work {
+    position: static;
+    min-height: 38px;
+    font-size: 10px;
+    padding: 8px 17px;
+  }
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .project-card {
+    max-width: 520px;
+    width: 100%;
+    margin: auto;
+    border-radius: 24px;
+  }
+  .project-visual {
+    height: 255px;
+    padding: 65px 29px 15px;
+  }
+  .product-device img {
+    height: 168px;
+  }
+  .project-tags {
+    left: 25px;
+    top: 20px;
+  }
+  .project-tags span {
+    font-size: 10px;
+  }
+  .project-body {
+    padding: 23px 27px 28px;
+    min-height: 180px;
+  }
+  .project-body h3 {
+    font-size: 37px;
+    margin: 10px 0;
+  }
+  .project-body h3 svg {
+    width: 28px;
+    height: 28px;
+  }
+  .project-body p {
+    font-size: 12px;
+    padding-right: 38px;
+    max-width: 380px;
+  }
+  .project-status {
+    font-size: 8px;
+  }
+  .round-arrow {
+    height: 37px;
+    width: 37px;
+    right: 25px;
+    bottom: 28px;
+  }
+  .round-arrow svg {
+    width: 21px;
+  }
+  .earlier-work {
+    grid-template-columns: 1fr;
+  }
+  .lab-section {
+    display: block;
+    min-height: 620px;
+    margin-top: 28px;
+    border-radius: 24px;
+  }
+  .lab-section > .scene img {
+    object-position: 65% center;
+  }
+  .lab-section:after {
+    background: linear-gradient(180deg, #f7eddb 0%, #f7edbdeb 34%, #f7eddb50 54%, transparent 70%);
+  }
+  .lab-copy {
+    padding: 28px 25px;
+    position: relative;
+    z-index: 2;
+  }
+  .lab-copy h2 {
+    font-size: 35px;
+  }
+  .lab-copy h2 em {
+    font-size: 31px;
+  }
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    max-width: 330px;
+    margin-bottom: 18px;
+  }
+  .lab-copy .eyebrow {
+    font-size: 8px;
+  }
+  .lab-copy .button {
+    font-size: 11px;
+    min-height: 40px;
+  }
+  .lab-notes {
+    position: relative;
+    z-index: 3;
+    margin-top: 2px;
+    padding: 0 22px 25px 29%;
+    gap: 15px;
+  }
+  .lab-note {
+    min-height: 125px;
+    padding: 13px 11px;
+  }
+  .lab-note h3 {
+    font-size: 21px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 8px;
+  }
+  .lab-note small {
+    font-size: 6px;
+  }
+  .lab-note > svg {
+    width: 19px;
+  }
+  .note-diagram {
+    font-size: 6px;
+    line-height: 1.5;
+  }
+  .lab-oreo {
+    width: 138px;
+    left: -10px;
+    bottom: 26px;
+    z-index: 4;
+  }
+  .about-section {
+    grid-template-columns: 1fr;
+    padding: 36px 9px 0;
+    gap: 30px;
+  }
+  .about-photo {
+    width: 69%;
+    height: 280px;
+    margin: 0 auto 0 8%;
+    max-width: 290px;
+  }
+  .about-photo figcaption {
+    font-size: 24px;
+    padding: 8px 16px;
+  }
+  .about-photo figcaption span {
+    font-size: 8px;
+  }
+  .about-copy {
+    padding: 0 3px;
+  }
+  .about-copy h2 {
+    font-size: 48px;
+  }
+  .about-copy .eyebrow {
+    font-size: 9px;
+  }
+  .about-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .education-pill {
+    font-size: 10px;
+    min-height: 37px;
+    margin-top: 14px;
+    padding: 6px 15px;
+  }
+  .about-note {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 15px 0 24px;
+  }
+  .about-note > p {
+    font-size: 31px;
+    margin: 3px 0 17px;
+  }
+  .about-note .eyebrow {
+    font-size: 7px;
+  }
+  .experience {
+    margin-top: -10px;
+  }
+  .experience summary {
+    font-size: 10px;
+    padding: 15px 2px;
+    gap: 10px;
+  }
+  .experience summary > span {
+    font-size: 8px;
+  }
+  .timeline {
+    grid-template-columns: 1fr;
+    padding: 15px 3px;
+  }
+  .capabilities {
+    padding: 28px 0;
+  }
+  .capability-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .capability {
+    grid-template-columns: 42% 58%;
+    min-height: 177px;
+  }
+  .capability > div:last-child {
+    padding: 17px 16px;
+  }
+  .capability h3 {
+    font-size: 36px;
+  }
+  .capability p {
+    font-size: 10px;
+  }
+  .capability > div:last-child > svg {
+    width: 27px;
+    height: 27px;
+  }
+  .tiny-tags {
+    gap: 5px;
+  }
+  .tiny-tags span {
+    font-size: 7px;
+    padding: 3px 6px;
+  }
+  .capability-image > svg {
+    width: 77px;
+  }
+  .contact-section {
+    grid-template-columns: 1fr;
+    padding: 35px 27px 33px;
+    gap: 27px;
+    border-radius: 23px 23px 0 0;
+  }
+  .contact-section:after {
+    background: linear-gradient(180deg, #471619c9, #341c20ed);
+  }
+  .contact-heading {
+    padding: 0;
+  }
+  .contact-heading h2 {
+    font-size: 48px;
+    line-height: 1.04;
+  }
+  .contact-heading .eyebrow {
+    font-size: 8px;
+  }
+  .contact-copy {
+    padding: 22px 0 0;
+    border-left: 0;
+    border-top: 1px solid #e4c09a80;
+  }
+  .contact-copy > p {
+    font-size: 12px;
+  }
+  .contact-links {
+    gap: 10px;
+  }
+  .contact-links .button {
+    min-height: 40px;
+    font-size: 10px;
+    padding: 9px 16px;
+  }
+  .contact-links .button:first-child {
+    width: 100%;
+    justify-content: flex-start;
+    word-break: break-all;
+    white-space: normal;
+    font-size: 10px;
+  }
+  .contact-links .button svg {
+    width: 17px;
+  }
+  .contact-secondary {
+    gap: 18px;
+  }
+  .contact-secondary a,
+  .contact-secondary button {
+    font-size: 10px;
+    min-height: 34px;
+  }
+  .site-footer {
+    padding: 15px 22px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .site-footer .brand span {
+    font-size: 8px;
+  }
+  .site-footer small {
+    font-size: 8px;
+    order: 3;
+    flex-basis: 100%;
+  }
+  .site-footer > a:last-child {
+    margin-left: auto;
+  }
+  .contact-form-wrap {
+    padding: 20px 15px;
+    margin-top: 0;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .form-note {
+    display: block;
+    margin: 15px 0 0;
+  }
+  .guide-inner {
+    padding: 20px;
+  }
+  .guide-heading {
+    gap: 7px;
+    margin-top: 18px;
+  }
+  .guide-heading > .oreo {
+    width: 73px;
+  }
+  .guide-heading h2 {
+    font-size: 30px;
+  }
+  .guide-heading .eyebrow {
+    font-size: 6px;
+  }
+  .guide-disclosure {
+    font-size: 8px;
+  }
+  .guide-answer {
+    padding: 16px;
+    font-size: 12px;
+  }
+  .guide-suggestions {
+    gap: 7px;
+  }
+  .guide-suggestions button {
+    font-size: 9px;
+  }
+  .guide-inner input {
+    font-size: 10px;
+  }
+  .case-main {
+    padding: 35px 24px 60px;
+  }
+  .case-main > h1 {
+    font-size: 57px;
+    overflow-wrap: anywhere;
+  }
+  .case-thesis {
+    font-size: 26px;
+  }
+  .case-field h2 {
+    font-size: 30px;
+  }
+  .case-field p {
+    font-size: 13px;
+  }
+  .case-nav strong {
+    font-size: 27px;
+  }
+  .case-image {
+    border-radius: 13px;
+  }
+  .research-diagram {
+    gap: 8px;
+    padding: 20px 10px;
+  }
+  .research-diagram span {
+    font-size: 9px;
+    padding: 10px;
+  }
+  .case-links .button {
+    white-space: normal;
+    text-align: center;
+  }
+}
+@media (max-width: 370px) {
+  .header-inner {
+    padding: 9px 16px;
+  }
+  .brand > span {
+    font-size: 8px;
+    letter-spacing: 0.14em;
+  }
+  .brand {
+    gap: 9px;
+  }
+  .brand > span {
+    padding-left: 9px;
+  }
+  .page-shell {
+    padding: 0 14px;
+  }
+  .hero-copy {
+    padding: 29px 3px 25px;
+  }
+  .hero h1 {
+    font-size: 9.1vw;
+  }
+  .hero-eyebrow {
+    font-size: 6px;
+    gap: 7px;
+  }
+  .hero-actions {
+    gap: 8px;
+  }
+  .hero-actions .button {
+    font-size: 10px;
+    padding: 10px 13px;
+  }
+  .hero-art {
+    height: 300px;
+    margin-left: 12px;
+  }
+  .portrait-mount {
+    right: 9%;
+    width: 43%;
+    height: 73%;
+  }
+  .hero-oreo {
+    width: 126px;
+    left: -25px;
+  }
+  .identity-strip > span {
+    font-size: 7px;
+    padding-left: 3px;
+    gap: 6px;
+  }
+  .identity-strip svg {
+    width: 15px;
+  }
+  .world-intro {
+    padding: 26px 20px;
+  }
+  .world-intro h2 {
+    font-size: 54px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 10px;
+    max-width: 175px;
+  }
+  .world-oreo {
+    right: 0;
+    width: 112px;
+    top: 151px;
+  }
+  .destinations {
+    left: 5%;
+    right: 5%;
+    gap: 8px;
+  }
+  .destination {
+    padding: 18px 8px 22px;
+    min-height: 155px;
+  }
+  .destination h3 {
+    font-size: 24px;
+  }
+  .destination p {
+    font-size: 7px;
+  }
+  .section-heading h2 {
+    font-size: 42px;
+  }
+  .project-visual {
+    height: 220px;
+    padding: 63px 22px 15px;
+  }
+  .product-device img {
+    height: 130px;
+  }
+  .project-body {
+    padding: 22px 22px 25px;
+  }
+  .project-body p {
+    font-size: 11px;
+  }
+  .lab-copy {
+    padding: 25px 20px;
+  }
+  .lab-copy h2 {
+    font-size: 31px;
+  }
+  .lab-copy h2 em {
+    font-size: 27px;
+  }
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .lab-notes {
+    padding-left: 24%;
+    gap: 10px;
+    padding-right: 17px;
+    margin-top: 18px;
+  }
+  .lab-note {
+    padding: 12px 9px;
+    min-height: 130px;
+  }
+  .lab-note h3 {
+    font-size: 18px;
+  }
+  .lab-oreo {
+    width: 114px;
+    left: -15px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 7px;
+  }
+  .contact-heading h2 {
+    font-size: 42px;
+  }
+  .contact-section {
+    padding: 30px 22px;
+  }
+  .contact-links .button:first-child {
+    font-size: 9px;
+    padding-left: 12px;
+  }
+  .guide-heading > .oreo {
+    width: 60px;
+  }
+  .guide-heading h2 {
+    font-size: 27px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .hero h1 span,
+  .hero h1 em {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+  .project-card,
+  .hero-art > .scene img {
+    transform: none !important;
+  }
+  .portrait-mount {
+    transform: rotate(5deg) !important;
+  }
+  .oreo-head {
+    transform: none !important;
+  }
+}
+/* Pass 02: optical balance, legibility and portrait caption. */
+.portrait-caption small {
+  font: inherit;
+  max-width: 60%;
+}
+.hero h1 {
+  padding-bottom: 0.08em;
+}
+.project-body p {
+  font-size: 13px;
+}
+.about-copy > p:not(.eyebrow) {
+  font-size: 13px;
+}
+.lab-copy > p:not(.eyebrow) {
+  font-size: 13px;
+}
+.capability p {
+  font-size: 10px;
+}
+.tiny-tags span {
+  font-size: 8px;
+}
+.lab-note > span:not(.note-pin) {
+  font-size: 10px;
+}
+.lab-note small {
+  font-size: 9px;
+}
+.note-diagram {
+  font-size: 7px;
+}
+.identity-strip > span {
+  font-size: 12px;
+}
+.destination p {
+  font-size: 12px;
+}
+.world-intro p:not(.eyebrow) {
+  font-size: 14px;
+}
+.scene-label {
+  background: #281e1980;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+.world-coordinate {
+  background: #281e19a0;
+  padding: 4px 7px;
+  border-radius: 3px;
+}
+.hero h1 em {
+  clip-path: none;
+}
+.guide-dialog:focus-visible {
+  outline: 3px solid var(--wine);
+}
+@media (max-width: 1200px) and (min-width: 701px) {
+  .identity-strip > span {
+    font-size: 10px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .destination p {
+    font-size: 10px;
+  }
+  .project-body p {
+    font-size: 12px;
+  }
+  .project-body {
+    min-height: 210px;
+  }
+  .about-copy > p:not(.eyebrow),
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 8px;
+  }
+  .lab-note small {
+    font-size: 8px;
+  }
+  .tiny-tags span {
+    font-size: 6px;
+  }
+  .note-diagram {
+    font-size: 6px;
+  }
+  .lab-section {
+    min-height: 320px;
+  }
+}
+@media (max-width: 950px) and (min-width: 701px) {
+  .world-intro p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .identity-strip > span {
+    font-size: 9px;
+  }
+  .destination p {
+    font-size: 9px;
+  }
+  .lab-copy > p:not(.eyebrow),
+  .about-copy > p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .project-body p {
+    font-size: 11px;
+  }
+  .capability p {
+    font-size: 9px;
+  }
+  .lab-note small {
+    font-size: 7px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 7px;
+  }
+  .note-diagram {
+    font-size: 5px;
+  }
+}
+@media (max-width: 700px) {
+  .portrait-caption small {
+    display: none;
+  }
+  .portrait-caption {
+    justify-content: center;
+    bottom: 8px;
+  }
+  .portrait-caption span {
+    font-size: 25px;
+  }
+  .identity-strip > span {
+    font-size: 9px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 12px;
+    max-width: 200px;
+  }
+  .destination p {
+    font-size: 9px;
+  }
+  .destination {
+    min-height: 170px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 8px;
+  }
+  .lab-note small {
+    font-size: 8px;
+  }
+  .note-diagram {
+    font-size: 6px;
+  }
+  .lab-note {
+    min-height: 140px;
+  }
+  .lab-section {
+    min-height: 660px;
+  }
+  .lab-oreo {
+    bottom: 20px;
+  }
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+  .all-work,
+  .lab-copy .button,
+  .education-pill,
+  .contact-links .button {
+    min-height: 44px;
+  }
+  .contact-secondary a,
+  .contact-secondary button {
+    min-height: 40px;
+  }
+  .guide-suggestions button {
+    min-height: 44px;
+  }
+  .about-photo {
+    margin-bottom: 12px;
+  }
+  .tiny-tags span {
+    font-size: 8px;
+  }
+  .capability p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 370px) {
+  .identity-strip > span {
+    font-size: 8px;
+  }
+  .world-intro p:not(.eyebrow) {
+    font-size: 11px;
+    max-width: 175px;
+  }
+  .destination p {
+    font-size: 8px;
+  }
+  .lab-note > span:not(.note-pin) {
+    font-size: 7px;
+  }
+  .lab-note small {
+    font-size: 7px;
+  }
+  .lab-copy > p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .lab-section {
+    min-height: 680px;
+  }
+}
+/* Pass 03: avoid expensive full-page SVG turbulence painting. */
+.atelier {
+  background-image: url("/assets/atelier/paper-grain.svg");
+  background-size: 160px;
+}
+
+/* Keep the mobile companion clear of research-note text and link targets. */
+@media (max-width: 700px) {
+  .lab-oreo {
+    width: 100px;
+    left: -5px;
+    bottom: 8px;
+  }
+}
+@media (max-width: 370px) {
+  .lab-oreo {
+    width: 78px;
+    left: 0;
+    bottom: 5px;
+  }
+}

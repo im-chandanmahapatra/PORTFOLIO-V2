@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Chandan Mahapatra — Open-frame C symbol">
+  <!-- Concept 2: Open-frame C — architectural frame with intentional diagonal light aperture -->
+  <!-- Outer frame with open right aperture -->
+  <path
+    d="M46 16 V11 H14 V53 H46 V48"
+    stroke="currentColor"
+    stroke-width="4.5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Inner light plane / stepped horizon bar in sienna -->
+  <path
+    d="M25 26 H49 M25 38 H41"
+    stroke="#B75C3D"
+    stroke-width="3.5"
+    stroke-linecap="square"
+  />
+  <!-- Corner optical anchor dot -->
+  <rect x="44" y="35.75" width="4.5" height="4.5" fill="currentColor" />
+</svg>

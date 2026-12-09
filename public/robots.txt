@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://chandanmahapatra.com/sitemap.xml
+Sitemap: https://dev-chandan-portfolio.vercel.app/sitemap.xml

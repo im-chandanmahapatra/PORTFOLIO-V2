@@ -30,7 +30,6 @@ chandan-portfolio/
 │   │   │   ├── media.ts             # Centralized Vite asset imports
 │   │   │   ├── Hero.tsx             # Hero section with cursor parallax
 │   │   │   ├── Intro.tsx            # Cinematic 3-scene intro sequence
-│   │   │   ├── IntroSignature.tsx   # SVG signature animation
 │   │   │   ├── Work.tsx             # Featured projects + archive list
 │   │   │   ├── Skills.tsx           # Solar system orbital visualization
 │   │   │   ├── About.tsx            # Editorial about with pull quote

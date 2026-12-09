@@ -1,0 +1,67 @@
+{
+  "images": [
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/cm-symbol.svg",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/atelier-mobile.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/chandan-portrait-480-d3Vhd2vy.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/world.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/tradevault-detail-Da7AfpGD.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/doseloop-detail-BG-PR2sG.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/harvestiq-detail-CixsHG9x.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/laboratory.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/chandan-portrait-480-d3Vhd2vy.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/atelier-mobile.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/world.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/world.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/world.webp",
+      "ok": true
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/atelier/cm-symbol-light.svg",
+      "ok": true
+    }
+  ],
+  "fontCheck": {
+    "serif": true,
+    "body": true,
+    "mono": true
+  },
+  "errors": [],
+  "productionTitle": "The World of Chandan \u2014 A Digital Atelier"
+}

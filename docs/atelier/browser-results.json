@@ -1,0 +1,160 @@
+{
+  "responsive": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 1366,
+      "scrollWidth": 1366,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "heroHeadline": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "overflow": false,
+      "heroHeadline": true
+    }
+  ],
+  "mobileMenu": true,
+  "menuEscape": true,
+  "guideProjects": "Start with TradeVault, DoseLoop and HarvestIQ. You can also explore his earlier Expense Tracker and One Stop case studies.\n\nSee selected work",
+  "guideHarvest": "HarvestIQ is a crypto portfolio and tax-loss harvesting dashboard. Chandan\u2019s contribution focuses on design and frontend engineering.\n\nExplore HarvestIQ",
+  "dialogClosed": true,
+  "earlier": true,
+  "formFailure": "The message couldn\u2019t be delivered. Please try again or use the email link below. Email Chandan directly.",
+  "routes": [
+    {
+      "path": "/work/tradevault",
+      "status": 200,
+      "heading": "TradeVault",
+      "overflow": false
+    },
+    {
+      "path": "/work/doseloop",
+      "status": 200,
+      "heading": "DoseLoop",
+      "overflow": false
+    },
+    {
+      "path": "/work/harvestiq",
+      "status": 200,
+      "heading": "HarvestIQ",
+      "overflow": false
+    },
+    {
+      "path": "/work/expense-tracker",
+      "status": 200,
+      "heading": "Expense Tracker",
+      "overflow": false
+    },
+    {
+      "path": "/work/one-stop",
+      "status": 200,
+      "heading": "One Stop",
+      "overflow": false
+    },
+    {
+      "path": "/research/forecasting",
+      "status": 200,
+      "heading": "When trees understand time.",
+      "overflow": false
+    },
+    {
+      "path": "/research/dose-states",
+      "status": 200,
+      "heading": "Small states. Calmer routines.",
+      "overflow": false
+    },
+    {
+      "path": "/research/system-thinking",
+      "status": 200,
+      "heading": "Clarity under complexity.",
+      "overflow": false
+    },
+    {
+      "path": "/research/ai-workflows",
+      "status": 200,
+      "heading": "Learning to build with AI.",
+      "overflow": false
+    }
+  ],
+  "notFound": {
+    "status": 404,
+    "text": "This path is still unwritten."
+  },
+  "files": [
+    {
+      "path": "/Chandan_Mahapatra_Resume.pdf",
+      "status": 200
+    },
+    {
+      "path": "/Chandan_Mahapatra_Research_Paper.pdf",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    }
+  ],
+  "reduced": "none",
+  "broken": [
+    "http://localhost:3000/assets/atelier/cm-symbol.svg"
+  ],
+  "errors": []
+}
